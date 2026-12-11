@@ -1,8 +1,21 @@
 # .qontinui/config.yml — qontinui PR-merge policy (edit to override dashboard settings)
 version: 1
-framework: generic
+framework: docs
 merge:
   confidence_threshold: 0.95
   escalate_paths:
-  - '**/*'
+  - '**/*.pem'
+  - '**/.env'
+  - '**/.env.*'
+  - '**/credentials*'
+  - '**/secrets*'
+  - .github/**
+  - package.json
+  - app.json
+  - Cargo.toml
+  - pyproject.toml
+  - requirements.txt
+  - go.mod
+  - app.config.*
+  - next.config.*
   auto_merge_categories: []
